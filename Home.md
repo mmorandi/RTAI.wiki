@@ -24,3 +24,15 @@ Older versions of RTAI also supported:
 - m68k (supporting both MMU and NOMMU cpus)
 
 The RTAI distribution includes RTAI-Lab, a tool chain to convert block diagrams into RTAI executables and to monitor their operation on various targets.
+
+# SVN:
+http://savannah.nongnu.org/projects/rtai
+
+# Downloads
+[RTAI repository](https://www.rtai.org/userfiles/downloads/RTAI)
+[RTAI-Lab repository](https://www.rtai.org/userfiles/downloads/RTAILAB)
+[RTAI Users contributions](https://www.rtai.org/userfiles/downloads/RTAICONTRIB)
+
+# RTAI Mailing Lists
+[Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
+[Subscribe / Unsubscribe](https://www.rtai.org/?Subscribe%2FUnsubscribe)
