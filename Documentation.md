@@ -1,4 +1,12 @@
-![RTAI logo](https://github.com/mmorandi/RTAI/blob/main/logo_rtai_small.jpg)
+***
+[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) *
+    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
+    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) *
+    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
+    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) *
+    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
+***
+
 
 In this section you'll find all the documents related to RTAI development and its applications, allowable for reading and downloads on this website.
 
