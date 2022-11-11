@@ -41,6 +41,7 @@ The Linux kernel design is similar to that of classic Unix systems: it uses a mo
 A kernel module is simply an object file containing routines and/or data to load into a running kernel. When loaded, the module code resides in the kernel's address space and executes entirely within the context of the kernel. Technically, a module can be any set of routines, with the one restriction that two functions, init_module() and cleanup_module(), must be provided. The first is executed once the module is loaded, and the second, before the module is unloaded from the kernel.
 
 The main functions to use to load /unload and inspect kernel modules are contained in the modutils package. They are:
+
 	- /sbin/insmod (insert a module into the running kernel)
 	- /sbin/rmmod (remove a module from the running kernel)
 	- /sbin/lsmod (inspect modules in the running codes)
@@ -72,9 +73,9 @@ This can be compiled with:
 ```
     gcc -c -D__KERNEL__ -DMODULE -o simple1 simple1.c
 ```
-Note that the kernel offers a different version of printf() called printk(); this works almost identically to the first except that it sends the output to a kernel ring buffer. At any istant you can examine the contents of the buffer using the command dmesg.
+Note that the kernel offers a different version of `printf()` called `printk()`; this works almost identically to the first except that it sends the output to a kernel ring buffer. At any istant you can examine the contents of the buffer using the command dmesg.
 
-If you want to set the value of the variable var at installation, include the following macro: MODULE_PARM(var,"i"); after its declaration.
+If you want to set the value of the variable var at installation, include the following macro: `MODULE_PARM(var,"i");` after its declaration.
 
 To avoid the gcc command line for all sources, let's use the Makefile facility. Here is an example for two sources, i.e. simple1.c and simple2.c.
 
@@ -89,7 +90,7 @@ clean:
 ####
 ```
 
-If you want to add a math function, say sin(), to our simple module you have to use the linker to get the sin() function into the kernel space. The Makefile becomes:
+If you want to add a math function, say `sin()`, to our simple module you have to use the linker to get the `sin()` function into the kernel space. The Makefile becomes:
 
 ```
 ####  Makefile ####
@@ -108,10 +109,11 @@ clean:
 
 ## Hardware registers
 If you want to do some real work, you have to learn how to read/write to hardware registers. It's very simple.
+
 	- Include the header file containing the definition of the macros #include
-	- Use inb() to read a byte from a 8-bits port and outb() to write a byte to a 8-bits port.
-	- Use inw() and outw() for 16-bits ports.
-	- If you include these macros and include the io.h file nothing will happen unless you use -O2 compiler flag; this option force the macros to be expanded.
+	- Use `inb()` to read a byte from a 8-bits port and `outb()` to write a byte to a 8-bits port.
+	- Use `inw()` and `outw()` for 16-bits ports.
+	- If you include these macros and include the io.h file nothing will happen unless you use `-O2` compiler flag; this option force the macros to be expanded.
 
 Here is a simple code that write a value to the parallel port.
 
