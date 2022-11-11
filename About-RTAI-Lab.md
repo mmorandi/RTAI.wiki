@@ -4,7 +4,6 @@
     [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
     [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) *
     [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
-    [Links](https://github.com/mmorandi/RTAI/wiki/Links) *
     [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI_Team) *
     [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive_announcements)
 ***
