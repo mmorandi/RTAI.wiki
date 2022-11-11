@@ -54,15 +54,19 @@ A module is built from a "C" source. Here is the simplest example of a kernel mo
 
 ```
 /*  simple1.c  */
+
 #include <linux/module.h>
 #include <linux/kernel.h>
 #include <linux/version.h>
+
 int var = 20;
+
 int init_module(void)
 {
     printk("\nVariable value: %d \n\n", var);
     return 0;
 }
+
 void cleanup_module(void)
 {
     printk("\n Bye \n\n");
