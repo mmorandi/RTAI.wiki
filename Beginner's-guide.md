@@ -182,6 +182,7 @@ Let's examine one by one.
      - UP , only for uniprocessors 
      - SMP , for multiprocessors 
      - MUP , only for multiprocessors 
+
      The scheduler services are: 
      - Task functions 
      - Timing functions 
