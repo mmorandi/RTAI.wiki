@@ -20,9 +20,10 @@ Typically real time tasks have the following types of requirements and/or constr
 RTAI means Real Time Application Interface. Strictly speaking, it is not a real time operating system, such as VXworks or QNX. It is based on the Linux kernel, providing the ability to make it fully pre-emptable.
 
 Linux is a standard time-sharing operating system which provides good average performance and highly sophisticated services. Like other OS, it offers to the applications at least the following services:
-	hardware management layer dealing with event polling or processor/peripheral interrupts
-	scheduler classes dealing with process activation, priorities, time slice
-	communications means among applications.
+	
+  - hardware management layer dealing with event polling or processor/peripheral interrupts
+  - scheduler classes dealing with process activation, priorities, time slice
+  - communications means among applications.
 
 Linux suffers from a lack of real time support. To obtain a timing correctness behaviour, it is necessary to make some changes in the kernel sources, i.e. in the interrupt handling and scheduling policies. In this way, you can have a real time platform, with low latency and high predicatbility requirements, within full non real time Linux environment (access to TCP/IP, graphical display and windowing systems, file and data base systems, etc.).
 
@@ -42,9 +43,9 @@ A kernel module is simply an object file containing routines and/or data to load
 
 The main functions to use to load/unload and inspect kernel modules are contained in the modutils package. They are:
 
-	- /sbin/insmod (insert a module into the running kernel)
-	- /sbin/rmmod (remove a module from the running kernel)
-	- /sbin/lsmod (inspect modules in the running codes)
+- /sbin/insmod (insert a module into the running kernel)
+- /sbin/rmmod (remove a module from the running kernel)
+- /sbin/lsmod (inspect modules in the running codes)
 
 Note that to manage with kernel modules you have to be root.
 
