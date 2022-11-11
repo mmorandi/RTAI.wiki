@@ -43,9 +43,9 @@ A kernel module is simply an object file containing routines and/or data to load
 
 The main functions to use to load/unload and inspect kernel modules are contained in the modutils package. They are:
 
-- /sbin/insmod (insert a module into the running kernel)
-- /sbin/rmmod (remove a module from the running kernel)
-- /sbin/lsmod (inspect modules in the running codes)
+- `/sbin/insmod` (insert a module into the running kernel)
+- `/sbin/rmmod` (remove a module from the running kernel)
+- `/sbin/lsmod` (inspect modules in the running codes)
 
 Note that to manage with kernel modules you have to be root.
 
