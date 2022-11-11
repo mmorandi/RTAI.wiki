@@ -1,6 +1,6 @@
 # RTAI - Real Time Application Interface Official Website# 
 
-This is the homepage of RTAI - the RealTime Application Interface for Linux - which lets you write applications with strict timing constraints for your favourite operating system. Like Linux itself this software is a community effort. If you are interested in what it does just join our mailing list and help our team!
+This is the homepage of **RTAI** - the **RealTime Application Interface** for **Linux** - which lets you write applications with strict timing constraints for your favorite operating system. Like Linux itself, this software is a community effort. If you are interested in what it does, just join our mailing list and help our team!
 
 RTAI supports:
 
@@ -9,7 +9,7 @@ RTAI supports:
 - ARM (obsolete support; it is being reworked)
 
  
-Older versions of RTAI supported also:
+Older versions of RTAI also supported:
 
 - PowerPC
 - m68k (supporting both MMU and NOMMU cpus)
