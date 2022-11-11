@@ -54,9 +54,9 @@ A module is built from a "C" source. Here is the simplest example of a kernel mo
 
 ```
 /*  simple1.c  */
-#include 
-#include 
-#include 
+#include <linux/module.h>
+#include <linux/kernel.h>
+#include <linux/version.h>
 int var = 20;
 int init_module(void)
 {
@@ -119,13 +119,16 @@ Here is a simple code that write a value to the parallel port.
 
 ```
 /* simplepp.c */
-#include 
-#include 
-#include 
+#include <linux/module.h>
+#include <linux/kernel.h>
+#include <linux/version.h>
 #include<sys/io.h>
+
 #define LPT 0x378
+
 int var = 20;
 MODULE_PARM(var,"i");
+
 void write_lpt (unsigned char byte)
 {
         outb(byte, LPT);
@@ -175,8 +178,7 @@ Let's examine one by one.
 2) The real time scheduler module, which is in charge of distributing the CPU to different tasks 
      present in the system, including Linux. The scheduling occurs when tasks perform certain 
      system calls and on timer handler activation (each 8254 interrupt) (for an explanation of timers 
-     and interrupts see  [RTAI Timers and Interrupts](https://www.rtai.org/userfiles/documentation/documents/guide.htm#timers_irq) ). The scheduler makes it elected the first 
-     highest priority task in a READY state. RTAI considers the priority `0` as the highest priority 
+     and interrupts see  [RTAI Timers and Interrupts](https://www.rtai.org/userfiles/documentation/documents/guide.htm#timers_irq) ). The scheduler makes it elected the first highest priority task in a READY state. RTAI considers the priority `0` as the highest priority 
      and `0x3fffFfff` the lowest. Linux is given priority `0x7fffFfff`. Given a priority level, 
      the first initialized task will be the first elected and will run to completion unless a task with a 
      higher priority is elected or it terminates or the task calls a blocking system function. RTAI 
