@@ -1,4 +1,13 @@
 # RTAI - Real Time Application Interface Official Website# 
+***
+[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) *
+    [About RTAI](https://github.com/mmorandi/RTAI/wiki/AboutRTAI) *
+    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/AboutRTAI-Lab) *
+    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
+    [Links](https://github.com/mmorandi/RTAI/wiki/Links) *
+    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI_Team) *
+    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive_announcements)
+***
 
 This is the homepage of **RTAI** - the **RealTime Application Interface** for **Linux** - which lets you write applications with strict timing constraints for your favorite operating system. Like Linux itself, this software is a community effort. If you are interested in what it does, just join our mailing list and help our team!
 
