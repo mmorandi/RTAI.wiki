@@ -34,6 +34,5 @@ http://savannah.nongnu.org/projects/rtai
 - [RTAI Users contributions](https://www.rtai.org/userfiles/downloads/RTAICONTRIB)
 
 # RTAI Mailing Lists
-[Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
-
-[Subscribe / Unsubscribe](https://www.rtai.org/?Subscribe%2FUnsubscribe)
+- [Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
+- [Subscribe / Unsubscribe](https://www.rtai.org/?Subscribe%2FUnsubscribe)
