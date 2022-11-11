@@ -19,7 +19,7 @@ Thanks a lot for your support!!!
 Name | Updated | Description
 -- | -- | --
 [Hardware Floating Point](https://github.com/mmorandi/RTAI/wiki/Hardware-Floating-Point) | 01/23/2006 | Hardware Floating Point Support in Interrupt Handlers.
-[RTAI and the RT-Linux patent](https://www.rtai.org/?Documentation___Articles___RTAI_and_the_RT-Linux_patent) | 01/31/2006 | RTAI and the RT-Linux patent, by E. Moglen, October 2001.
+[RTAI and the RT-Linux patent](https://github.com/mmorandi/RTAI/wiki/RTAI-and-the-RT-Linux-patent) | 01/31/2006 | RTAI and the RT-Linux patent, by E. Moglen, October 2001.
 [RTAI History](https://www.rtai.org/userfiles/documentation/documents/history.pdf) | 01/18/2006 | On these slides you can learn more about the history of RTAI (or download the PDF version)
 [RTAI: a Beginner's Guide](https://github.com/mmorandi/RTAI/wiki/Beginner's-guide) | 01/24/2006 | A comprehensive introduction to the Realtime Application Interface.
 
