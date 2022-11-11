@@ -20,9 +20,11 @@ b17d58f1b80b6ec1595b7d2827920a3cc5f4baaa6056b833b195350ff24a041776a355472f3130eb
     * other (very) few minor spots.
 
 - May 15, 2017 **RTAI 5.0.1 released**<p>The tarball is available at [rtai-5.0.1.tar.bz2](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAICONTRIB/rtai-5.0.1.tar.bz2)
-    * Added missing files and fixed wrong module parm declaration for kernel_latency and user_latency. See the Changelog.
+    * Added missing files and fixed wrong module parm declaration for kernel_latency and user_latency. 
+    * See the Changelog.
 
 - May 05, 2017 **RTAI 5.0 released**<p>The tarball is available at [rtai-5.0.tar.bz2](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAI/rtai-5.0.tar.bz2)
-    * Support of scattered Linux versions from 3.10 to 4.4; for the whens and whats see the Changelog.
+    * Support of scattered Linux versions from 3.10 to 4.4; 
+    * for the whens and whats see the Changelog.
 
 - Older announcements were lost moving from the previous CMS to github's wiki pages
