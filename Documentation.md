@@ -12,3 +12,21 @@ Name | Updated | Description
 [RTAI and the RT-Linux patent](https://www.rtai.org/?Documentation___Articles___RTAI_and_the_RT-Linux_patent) | 01/31/2006 | RTAI and the RT-Linux patent, by E. Moglen, October 2001.
 [RTAI History](https://www.rtai.org/userfiles/documentation/documents/history.pdf) | 01/18/2006 | On these slides you can learn more about the history of RTAI (or download the PDF version)
 [RTAI: a Beginner's Guide](https://www.rtai.org/?Documentation___Articles___RTAI%3A_a_Beginner%27s_Guide) | 01/24/2006 | A comprehensive introduction to the Realtime Application Interface.
+
+
+
+
+##Conference Papers
+
+Papers presented at National and International Congresses related to RTAI project and its applications.
+
+Link | Name
+-- | --
+| CACSD under RTAI Linux with Rtai-Lab, R. Bucher, L. Dozio: CACSD under RTAI Linux with Rtai-Lab, Realtime Linux Workshop Valencia 2003.
+[Complex Control Systems, Applications of DIAPM-RTAI at DIAPM](https://www.rtai.org/userfiles/documentation/documents/App_Vienna99.pdf) | 
+E. Bianchi, L. Dozio, G.L. Ghiringhelli, P. Mantegazza: Complex Control Systems, Applications of DIAPM-RTAI at DIAPM, Realtime Linux Workshop Vienna 1999.
+[Linux Real Time Application Interface (RTAI) in low cost high performance motion control](https://www.rtai.org/userfiles/documentation/documents/motioncontrol2003.pdf) | L. Dozio, P. Mantegazza: Linux Real Time Application Interface (RTAI) in low cost high performance motion control, Motion Control 2003, a conference of ANIPLA, Associazione Nazionale Italiana per l'Automazione (National Italian Association for Automation), Milano, Italy, 27-28 March 2003.
+[Rapid Controller Prototyping with Matlab/Simulink and Linux](https://www.rtai.org/userfiles/documentation/documents/rtailab.pdf) | R. Bucher, S. Balemi: Rapid Controller Prototyping with Matlab/Simulink and Linux, ACE2003- 6th IFAC Symposium on Advances in Control Education, Oulu, Finland, 16-18 June 2003.
+Real Time Distributed Control Systems Using RTAI  | L. Dozio, P. Mantegazza: Real Time Distributed Control Systems Using RTAI, Sixth IEEE International Symposium on Object-Oriented Real-Time Distributed Computing, Hakodate, Hokkaido, Japan, 14-16 May 2003.
+[Some Experiences in fast hard realtime control in user space with RTAI-LXRT](https://www.rtai.org/userfiles/documentation/documents/App_Orlando00.pdf) | E. Bianchi, L. Dozio: Some Experiences in fast hard realtime control in user space with RTAI-LXRT,Realtime Linux Workshop Orlando 2000.
+[Using MATLAB-Simulink RTW to Build Real Time Control Applications in User Space with RTAI-LXRT](https://www.rtai.org/userfiles/documentation/documents/quaranta_mantegazza.pdf) | G. Quaranta, P. Mantegazza: Using MATLAB-Simulink RTW to Build Real Time Control Applications in User Space with RTAI-LXRT, Realtime Linux Workshop Milano 2001.
