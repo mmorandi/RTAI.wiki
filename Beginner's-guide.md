@@ -38,9 +38,9 @@ RTAI is very much module oriented. So to understand and be able to use RTAI is n
 
 The Linux kernel design is similar to that of classic Unix systems: it uses a monolithic architecture with file systems, device drivers, and other pieces statically linked into the kernel image to be used at boot time. The use of dynamic kernel modules allows you to write portions of the kernel as separate objects that can be loaded and unloaded on a running system.
 
-A kernel module is simply an object file containing routines and/or data to load into a running kernel. When loaded, the module code resides in the kernel's address space and executes entirely within the context of the kernel. Technically, a module can be any set of routines, with the one restriction that two functions, init_module() and cleanup_module(), must be provided. The first is executed once the module is loaded, and the second, before the module is unloaded from the kernel.
+A kernel module is simply an object file containing routines and/or data to load into a running kernel. When loaded, the module code resides in the kernel's address space and executes entirely within the context of the kernel. Technically, a module can be any set of routines, with the one restriction that two functions, `init_module()` and `cleanup_module()`, must be provided. The first is executed once the module is loaded, and the second, before the module is unloaded from the kernel.
 
-The main functions to use to load /unload and inspect kernel modules are contained in the modutils package. They are:
+The main functions to use to load/unload and inspect kernel modules are contained in the modutils package. They are:
 
 	- /sbin/insmod (insert a module into the running kernel)
 	- /sbin/rmmod (remove a module from the running kernel)
@@ -110,7 +110,7 @@ clean:
 ## Hardware registers
 If you want to do some real work, you have to learn how to read/write to hardware registers. It's very simple.
 
-	- Include the header file containing the definition of the macros #include
+	- Include the header file containing the definition of the macros `#include<sys/io.h>`
 	- Use `inb()` to read a byte from a 8-bits port and `outb()` to write a byte to a 8-bits port.
 	- Use `inw()` and `outw()` for 16-bits ports.
 	- If you include these macros and include the io.h file nothing will happen unless you use `-O2` compiler flag; this option force the macros to be expanded.
@@ -122,7 +122,7 @@ Here is a simple code that write a value to the parallel port.
 #include 
 #include 
 #include 
-#include 
+#include<sys/io.h>
 #define LPT 0x378
 int var = 20;
 MODULE_PARM(var,"i");
@@ -146,6 +146,7 @@ void cleanup_module(void)
 ## RTAI Modules.
 
 To use RTAI, you have to load the modules that implement whatever RTAI capabilities you need. According to 1.3 release, available are the following core modules:
+
 	- rtai
 	- rtai_sched
 	- rtai_fifos
@@ -162,8 +163,8 @@ Let's examine one by one.
      of the Linux irq handlers entry addresses and initializes the interrupts chips (ic) management 
      specific functions. But when you install rtai with the usual insmod rtai command nothing 
      happens, as rtai is a dormant module. You must specifically mount it when is needed by 
-     other modules calling rt_mount_rtai() to activate it. You must unmount it as well when 
-     it is not required anymore, by calling rt_umount_rtai(), which put rtai back into its 
+     other modules calling `rt_mount_rtai()` to activate it. You must unmount it as well when 
+     it is not required anymore, by calling `rt_umount_rtai()`, which put rtai back into its 
      bed to sleep. The mount call activates rtai and, even if you do not use any of its services Linux 
      work toward the hardware is filtered by rtai. The most important thing happening when you 
      mount RTAI is that from that very instant Linux is no more in power of disabling/enabling 
@@ -175,8 +176,8 @@ Let's examine one by one.
      present in the system, including Linux. The scheduling occurs when tasks perform certain 
      system calls and on timer handler activation (each 8254 interrupt) (for an explanation of timers 
      and interrupts see  [RTAI Timers and Interrupts](https://www.rtai.org/userfiles/documentation/documents/guide.htm#timers_irq) ). The scheduler makes it elected the first 
-     highest priority task in a READY state. RTAI considers the priority 0 as the highest priority 
-     and 0x3fffFfff the lowest. Linux is given priority 0x7fffFfff. Given a priority level, 
+     highest priority task in a READY state. RTAI considers the priority `0` as the highest priority 
+     and `0x3fffFfff` the lowest. Linux is given priority `0x7fffFfff`. Given a priority level, 
      the first initialized task will be the first elected and will run to completion unless a task with a 
      higher priority is elected or it terminates or the task calls a blocking system function. RTAI 
      supports both periodic and oneshot mode for the real time scheduler. 
