@@ -26,6 +26,7 @@ The RTAI distribution includes RTAI-Lab, a tool chain to convert block diagrams 
 
 # SVN:
 http://savannah.nongnu.org/projects/rtai
+
 Two development branches are available:
   - vesuvio : this branch is relatively stable, and can be used, with some caution, for production
   - magma : this branch can be in an unstable state, but it should be possible to use it as well
