@@ -29,3 +29,21 @@ N.A. | CACSD under RTAI Linux with Rtai-Lab, R. Bucher, L. Dozio, Realtime Linux
 N.A.  | L. Dozio, P. Mantegazza: Real Time Distributed Control Systems Using RTAI, Sixth IEEE International Symposium on Object-Oriented Real-Time Distributed Computing, Hakodate, Hokkaido, Japan, 14-16 May 2003.
 [Some Experiences in fast hard realtime control in user space with RTAI-LXRT](https://www.rtai.org/userfiles/documentation/documents/App_Orlando00.pdf) | E. Bianchi, L. Dozio: Some Experiences in fast hard realtime control in user space with RTAI-LXRT,Realtime Linux Workshop Orlando 2000.
 [Using MATLAB-Simulink RTW to Build Real Time Control Applications in User Space with RTAI-LXRT](https://www.rtai.org/userfiles/documentation/documents/quaranta_mantegazza.pdf) | G. Quaranta, P. Mantegazza: Using MATLAB-Simulink RTW to Build Real Time Control Applications in User Space with RTAI-LXRT, Realtime Linux Workshop Milano 2001.
+
+##Reference documents
+
+
+Board Benchmarks | 02/04/2006
+-- | --
+Find out which boards work well for hard realtime and which ones have problems.
+RTAI 3.3 User Manual rev 0.2 | 05/04/2006
+A  new release of the official RTAI User Manual containing 2 new chapters:  3rd which covers how to work with the CVS and 5th which explains the  schedulers. Chapther 4 has also some new tests described. Comments and  suggestions are welcome. (by G.Racciu and P.Mantegazza)
+RTAI 3.4 User Manual rev 0.3 | 10/04/2006
+This  release of the RTAI User Manual contains a new chapter (6) which covers  the "Task creation and timers". In addition you will find several added  subjects here and there plus some new parts covering the 3.4 release.  Comments and suggestions are welcome. You can address them to  gracciu(at)xystum.it who is the offcial RTAI-doc mantainer.
+
+[Board Benchmarks](https://www.rtai.org/userfiles/documentation/documents/board.pdf) 	02/04/2006
+Find out which boards work well for hard realtime and which ones have problems.
+[RTAI 3.3 User Manual rev 0.2](https://www.rtai.org/userfiles/documentation/documents/RTAI_User_Manual.pdf) 	05/04/2006
+A new release of the official RTAI User Manual containing 2 new chapters: 3rd which covers how to work with the CVS and 5th which explains the schedulers. Chapther 4 has also some new tests described. Comments and suggestions are welcome. (by G.Racciu and P.Mantegazza)
+[RTAI 3.4 User Manual rev 0.3](https://www.rtai.org/userfiles/documentation/documents/RTAI_User_Manual_34_03.pdf) 	10/04/2006
+This release of the RTAI User Manual contains a new chapter (6) which covers the "Task creation and timers". In addition you will find several added subjects here and there plus some new parts covering the 3.4 release. Comments and suggestions are welcome. You can address them to gracciu(at)xystum.it who is the offcial RTAI-doc mantainer.
