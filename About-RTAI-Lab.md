@@ -19,7 +19,9 @@ See also:
     [RTAI-TARGET-HOWTO](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAILAB/RTAI-TARGET-HOWTO.txt)
     [RTAI-Lab repository](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAILAB)
 
-RTAI-Lab main features
+![RTAI-Lab in action](https://www.rtai.org/userfiles/images/coverfigsmall4.gif)
+
+### RTAI-Lab main features
 
 - Adds [RTAI-Lib palette](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAILAB/RTAILibPaletteKDE.gif) of RTAI blocks to [Scicos](http://www.scicos.org/) to develop real-time block diagrams
 - Enables host and target systems to communicate via net_rpc
@@ -28,7 +30,7 @@ RTAI-Lab main features
 - Possibility to port Matlab/Simulink/Real-Time Workshop projects to RTAI
 - Interfaces to signal acquisition hardware and other devices supported by [Comedi](http://www.comedi.org/)
 
-RTAI-Lab bug reports
+### RTAI-Lab bug reports
 
 To report bugs, ask questions, or submit improvements contact roberto.bucher at supsi.ch.For bug reports please provide Linux kernel version, RTAI version, RTAI patch number, CPU type, data acqusition hardware type, Scilab version, gcc/g++/cpp versions, the block diagram that may cause the bug (.cos file), outputs using verbose option "-v", and possibly kernel logs resulting from "tail -f /var/log/syslog".
 RTAI-Lab project leaders
