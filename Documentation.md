@@ -40,4 +40,4 @@ Link | Description
 [RTAI 3.4 User Manual rev 0.3](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/documents/RTAI_User_Manual_34_03.pdf) | This release of the RTAI User Manual contains a new chapter (6) which covers the "Task creation and timers". In addition you will find several added subjects here and there plus some new parts covering the 3.4 release. Comments and suggestions are welcome. You can address them to gracciu(at)xystum.it who is the offcial RTAI-doc mantainer.
 
 ## API Documentation
-You will find on this page the [API documentations](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/magma/html/api/) corresponding to the stable branch.
+(OUTDATED) You will find on this page the [API documentations](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/magma/html/api/) corresponding to the stable branch.
