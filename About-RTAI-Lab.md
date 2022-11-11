@@ -1,4 +1,3 @@
-![RTAI logo](https://github.com/mmorandi/RTAI/blob/main/logo_rtai_small.jpg)
 ***
 [Homepage](https://github.com/mmorandi/RTAI/wiki/Home) *
     [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
