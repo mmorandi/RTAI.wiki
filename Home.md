@@ -35,4 +35,4 @@ http://savannah.nongnu.org/projects/rtai
 
 # RTAI Mailing Lists
 - [Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
-- [Subscribe / Unsubscribe](https://www.rtai.org/?Subscribe%2FUnsubscribe)
+- [Subscribe / Unsubscribe instructions](https://github.com/mmorandi/RTAI/wiki/Mailing-List)
