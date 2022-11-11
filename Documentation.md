@@ -23,7 +23,7 @@ Papers presented at National and International Congresses related to RTAI projec
 Link | Name
 -- | --
 N.A. | CACSD under RTAI Linux with Rtai-Lab, R. Bucher, L. Dozio, Realtime Linux Workshop Valencia 2003.
-[Complex Control Systems, Applications of DIAPM-RTAI at DIAPM](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/documents/App_Vienna99.pdf) | E. Bianchi, L. Dozio, G.L. Ghiringhelli, P. Mantegazza: Complex Control Systems, Applications of DIAPM-RTAI at DIAPM, Realtime Linux Workshop Vienna 1999.
+N.A. | E. Bianchi, L. Dozio, G.L. Ghiringhelli, P. Mantegazza: Complex Control Systems, Applications of DIAPM-RTAI at DIAPM, Realtime Linux Workshop Vienna 1999.
 [Linux Real Time Application Interface (RTAI) in low cost high performance motion control](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/documents/motioncontrol2003.pdf) | L. Dozio, P. Mantegazza: Linux Real Time Application Interface (RTAI) in low cost high performance motion control, Motion Control 2003, a conference of ANIPLA, Associazione Nazionale Italiana per l'Automazione (National Italian Association for Automation), Milano, Italy, 27-28 March 2003.
 [Rapid Controller Prototyping with Matlab/Simulink and Linux](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/documents/rtailab.pdf) | R. Bucher, S. Balemi: Rapid Controller Prototyping with Matlab/Simulink and Linux, ACE2003- 6th IFAC Symposium on Advances in Control Education, Oulu, Finland, 16-18 June 2003.
 N.A.  | L. Dozio, P. Mantegazza: Real Time Distributed Control Systems Using RTAI, Sixth IEEE International Symposium on Object-Oriented Real-Time Distributed Computing, Hakodate, Hokkaido, Japan, 14-16 May 2003.
