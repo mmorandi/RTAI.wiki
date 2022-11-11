@@ -34,7 +34,9 @@ save_fpenv(linux_fpe);    # To save Linux FPU environment. Needed only
 restore_fpenv(task_fpe);  # To restore your FPU environment. Needed
                           # only if it can be interrupted or if you left
 			  # some intermediate results in it.
+
 >> PUT HERE ALL YOUR INTERRUPT SERVICE ROUTINE FLOATING POINT CALCULATIONS. <<
+
 save_fpenv(task_fpe);     # To save your FPU environment. Needed only if there
                           # is a suspect that any intermediate result, to be
                           # used at the next interrupts service, can be left
@@ -63,6 +65,7 @@ Thus, in the case Linux uses the FPU and you are sure that no meaningful interme
 save_cr0_and_clts(cr0);      # To save Linux cr0 state. Always to be done.
 save_fpenv(linux_fpe);       # To save Linux FPU environment. Needed only if
                              # any Linux process uses the FPU.
+
 >> PUT HERE ALL YOUR INTERRUPT SERVICE ROUTINE FLOATING POINT CALCULATIONS. <<
   
 restore_fpenv(linux_fpe);    # To restore the previously saved Linux
@@ -76,6 +79,7 @@ If, beside fulfilling the no intermediate result in the FPU, you are sure that L
 ```
 save_cr0_and_clts(cr0);      # To save Linux cr0 state.
                              # Always to be done.
+
 >> PUT HERE ALL YOUR INTERRUPT SERVICE ROUTINE FLOATING POINT CALCULATIONS. <<
 ```
 
@@ -92,6 +96,7 @@ save_cr0_and_clts(cr0);      # To save Linux cr0 state. Always to be done.
 restore_fpenv(task_fpe);     # To restore your FPU environment. Needed
                              # only if it can be interrupted or if you
                              # left some intermediate results in it.
+
 >> PUT HERE ALL YOUR INTERRUPT SERVICE ROUTINE FLOATING POINT CALCULATIONS. <<
   
 save_fpenv(task_fpe);        # To save your FPU environment. Needed
