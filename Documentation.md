@@ -1,3 +1,5 @@
+![RTAI logo](https://github.com/mmorandi/RTAI/blob/main/logo_rtai_small.jpg)
+
 In this section you'll find all the documents related to RTAI development and its applications, allowable for reading and downloads on this website.
 
 We invite all users to contribute sending documents related to their specific applications of RTAI or, or preparing by theirself specific documents in support to the RTAI project.
