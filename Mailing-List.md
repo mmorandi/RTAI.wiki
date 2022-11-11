@@ -4,8 +4,8 @@
     [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
     [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) *
     [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI_Team) *
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive_announcements)
+    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) *
+    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
 ***
 The RTAI users' mailing list is the primary communications medium for discussion of all kinds of problems and ideas. If you need help, if you want to contribute something to the project, or if you have found a bug the mailing list is the first address to contact. 
 
