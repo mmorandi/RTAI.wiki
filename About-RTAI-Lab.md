@@ -4,8 +4,8 @@
     [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
     [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) *
     [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI_Team) *
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive_announcements)
+    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) *
+    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
 ***
 
 The RTAI-Lab project provides a tool chain to develop block diagrams that can be compiled and executed on the [RTAI](http://www.rtai.org/) real-time Linux operating system. RTAI-Lab is included in the RTAI distribution.
