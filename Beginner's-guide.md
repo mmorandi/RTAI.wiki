@@ -115,7 +115,7 @@ clean:
 ## Hardware registers
 If you want to do some real work, you have to learn how to read/write to hardware registers. It's very simple.
 
-  - Include the header file containing the definition of the macros `#include<sys/io.h>`
+  - Include the header file containing the definition of the macros: `#include <sys/io.h>`
   - Use `inb()` to read a byte from a 8-bits port and `outb()` to write a byte to a 8-bits port.
   - Use `inw()` and `outw()` for 16-bits ports.
   - If you include these macros and include the io.h file nothing will happen unless you use `-O2` compiler flag; this option force the macros to be expanded.
@@ -127,7 +127,7 @@ Here is a simple code that write a value to the parallel port.
 #include <linux/module.h>
 #include <linux/kernel.h>
 #include <linux/version.h>
-#include<sys/io.h>
+#include <sys/io.h>
 
 #define LPT 0x378
 
