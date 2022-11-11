@@ -1,8 +1,8 @@
 # RTAI - Real Time Application Interface Official Website# 
 ***
 [Homepage](https://github.com/mmorandi/RTAI/wiki/Home) *
-    [About RTAI](https://github.com/mmorandi/RTAI/wiki/AboutRTAI) *
-    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/AboutRTAI-Lab) *
+    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) *
+    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) *
     [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) *
     [Links](https://github.com/mmorandi/RTAI/wiki/Links) *
     [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI_Team) *
