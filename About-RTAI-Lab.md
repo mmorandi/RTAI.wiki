@@ -35,4 +35,4 @@ To report bugs, ask questions, or submit improvements contact roberto.bucher at 
 RTAI-Lab project leaders
 
 [Roberto Bucher](http://www.dti.supsi.ch/%7Ebucher), roberto.bucher at supsi.ch
-[Lorenzo Dozio](http://www.aero.polimi.it/IT/people_search.php?%20option=surname&target=dozio), lorenzo.dozio at polimi.it
+[Lorenzo Dozio](https://www.aero.polimi.it/index.php?id=263&uid=60749&L=0), lorenzo.dozio at polimi.it
