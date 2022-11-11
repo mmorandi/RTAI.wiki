@@ -23,12 +23,12 @@ See also:
 
 RTAI-Lab main features
 
-    Adds [RTAI-Lib palette](https://www.rtai.org/userfiles/downloads/RTAILAB/RTAILibPaletteKDE.gif) of RTAI blocks to [Scicos](http://www.scicos.org/) to develop real-time block diagrams
-    Enables host and target systems to communicate via net_rpc
-    xrtailab virtual oscilloscope and monitoring application lets you interact with the real-time executable
-    Automatic real-time code generation from Scilab/Scicos
-    Possibility to port Matlab/Simulink/Real-Time Workshop projects to RTAI
-    Interfaces to signal acquisition hardware and other devices supported by [Comedi](http://www.comedi.org/)
+- Adds [RTAI-Lib palette](https://www.rtai.org/userfiles/downloads/RTAILAB/RTAILibPaletteKDE.gif) of RTAI blocks to [Scicos](http://www.scicos.org/) to develop real-time block diagrams
+- Enables host and target systems to communicate via net_rpc
+- xrtailab virtual oscilloscope and monitoring application lets you interact with the real-time executable
+- Automatic real-time code generation from Scilab/Scicos
+- Possibility to port Matlab/Simulink/Real-Time Workshop projects to RTAI
+- Interfaces to signal acquisition hardware and other devices supported by [Comedi](http://www.comedi.org/)
 
 RTAI-Lab bug reports
 
