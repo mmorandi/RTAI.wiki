@@ -1,0 +1,2 @@
+- May 19, 2021: [RTAI 5.3 released](https://www.rtai.org/?Archive_announcements&id=41)
+- May 2019: [RTAI 5.2 released](https://www.rtai.org/?Archive_announcements&newsaction=view&newsID=40&page=)
