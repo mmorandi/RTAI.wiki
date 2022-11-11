@@ -20,3 +20,5 @@ b17d58f1b80b6ec1595b7d2827920a3cc5f4baaa6056b833b195350ff24a041776a355472f3130eb
     * porting to the latest available Linux kernel patches, up to 4.14.111
     * updates to the math support in kernel space
     * other (very) few minor spots.
+
+- Older announcements were lost moving from the previous CMS to github's wiki pages
