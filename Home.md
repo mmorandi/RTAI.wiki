@@ -29,7 +29,7 @@ http://savannah.nongnu.org/projects/rtai
 
 # Downloads
 - [RTAI repository](https://www.rtai.org/userfiles/downloads/RTAI)
-- [RTAI latest release]()
+- [RTAI latest release](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAI/rtai-5.3.tar.bz2)
 - [RTAI-Lab repository](https://www.rtai.org/userfiles/downloads/RTAILAB)
 - [RTAI Users contributions](https://www.rtai.org/userfiles/downloads/RTAICONTRIB)
 
