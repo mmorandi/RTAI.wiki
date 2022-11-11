@@ -28,10 +28,10 @@ The RTAI distribution includes RTAI-Lab, a tool chain to convert block diagrams 
 http://savannah.nongnu.org/projects/rtai
 
 # Downloads
-- [RTAI repository](https://www.rtai.org/userfiles/downloads/RTAI)
+- [RTAI repository](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAI)
 - [RTAI latest release](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAI/rtai-5.3.tar.bz2)
-- [RTAI-Lab repository](https://www.rtai.org/userfiles/downloads/RTAILAB)
-- [RTAI Users contributions](https://www.rtai.org/userfiles/downloads/RTAICONTRIB)
+- [RTAI-Lab repository](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAILAB)
+- [RTAI Users contributions](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAICONTRIB)
 
 # RTAI Mailing Lists
 - [Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
