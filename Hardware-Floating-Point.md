@@ -116,4 +116,4 @@ A thank to Daniele Lugli, he was fundamental in pointing out such a crucial prob
 Document written and copyrighted by: P. Mantegazza.
 Dipartimento di Ingegneria Aerospaziale
 Politecnico di Milano
-e-mail: [mantegazza@aero.polimi.it](mailto:mantegazza@aero.polimi.it)
+e-mail: [paolo.mantegazza@polimi.it](mailto:paolo.mantegazza@polimi.it)
