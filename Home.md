@@ -1,6 +1,6 @@
 # RTAI - Real Time Application Interface Official Website ![RTAI logo](https://github.com/mmorandi/RTAI/blob/main/logo_rtai_small.jpg)
 ***
-[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) &nbsp;
+[Homepage](Home) &nbsp;
     [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) &nbsp;
     [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) &nbsp;
     [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) &nbsp;
