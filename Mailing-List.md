@@ -1,11 +1,11 @@
 # RTAI - Real Time Application Interface Official Website
 ***
-[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) &nbsp;
-    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) &nbsp;
-    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) &nbsp;
-    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) &nbsp;
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) &nbsp;
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
+[Homepage](Home) &nbsp;
+    [About RTAI](About-RTAI) &nbsp;
+    [About RTAI-Lab](About-RTAI-Lab) &nbsp;
+    [Documentation](Documentation) &nbsp;
+    [RTAI Team](RTAI-Team) &nbsp;
+    [Archive announcements](Archive-announcements)
 ***
 The RTAI users' mailing list is the primary communications medium for discussion of all kinds of problems and ideas. If you need help, if you want to contribute something to the project, or if you have found a bug the mailing list is the first address to contact. 
 

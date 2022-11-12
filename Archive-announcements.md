@@ -1,10 +1,10 @@
 ***
-[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) &nbsp;
-    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) &nbsp;
-    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) &nbsp;
-    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) &nbsp;
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) &nbsp;
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
+[Homepage](Home) &nbsp;
+    [About RTAI](About-RTAI) &nbsp;
+    [About RTAI-Lab](About-RTAI-Lab) &nbsp;
+    [Documentation](Documentation) &nbsp;
+    [RTAI Team](RTAI-Team) &nbsp;
+    [Archive announcements](Archive-announcements)
 ***
 
 - May 19, 2021: **RTAI 5.3 released**<p> The tarball is available at [rtai-5.3.tar.bz2](https://github.com/mmorandi/RTAI/blob/main/userfiles/downloads/RTAI/rtai-5.3.tar.bz2)<p> Supports up to Linux 4.19.

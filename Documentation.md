@@ -1,10 +1,10 @@
 ***
-[Homepage](https://github.com/mmorandi/RTAI/wiki/Home) &nbsp;
-    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) &nbsp;
-    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) &nbsp;
-    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) &nbsp;
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) &nbsp;
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
+[Homepage](Home) &nbsp;
+    [About RTAI](About-RTAI) &nbsp;
+    [About RTAI-Lab](About-RTAI-Lab) &nbsp;
+    [Documentation](Documentation) &nbsp;
+    [RTAI Team](RTAI-Team) &nbsp;
+    [Archive announcements](Archive-announcements)
 ***
 
 
@@ -18,10 +18,10 @@ Thanks a lot for your support!!!
 ## Articles
 Name | Updated | Description
 -- | -- | --
-[Hardware Floating Point](https://github.com/mmorandi/RTAI/wiki/Hardware-Floating-Point) | 01/23/2006 | Hardware Floating Point Support in Interrupt Handlers.
-[RTAI and the RT-Linux patent](https://github.com/mmorandi/RTAI/wiki/RTAI-and-the-RT-Linux-patent) | 01/31/2006 | RTAI and the RT-Linux patent, by E. Moglen, October 2001.
+[Hardware Floating Point](Hardware-Floating-Point) | 01/23/2006 | Hardware Floating Point Support in Interrupt Handlers.
+[RTAI and the RT-Linux patent](RTAI-and-the-RT-Linux-patent) | 01/31/2006 | RTAI and the RT-Linux patent, by E. Moglen, October 2001.
 [RTAI History](https://github.com/mmorandi/RTAI/tree/main/userfiles/documentation/documents/history.pdf) | 01/18/2006 | On these slides you can learn more about the history of RTAI (or download the PDF version)
-[RTAI: a Beginner's Guide](https://github.com/mmorandi/RTAI/wiki/Beginner's-guide) | 01/24/2006 | A comprehensive introduction to the Realtime Application Interface.
+[RTAI: a Beginner's Guide](Beginner's-guide) | 01/24/2006 | A comprehensive introduction to the Realtime Application Interface.
 
 
 
