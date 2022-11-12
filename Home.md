@@ -1,11 +1,11 @@
 # RTAI - Real Time Application Interface Official Website ![RTAI logo](https://github.com/mmorandi/RTAI/blob/main/logo_rtai_small.jpg)
 ***
 [Homepage](Home) &nbsp;
-    [About RTAI](https://github.com/mmorandi/RTAI/wiki/About-RTAI) &nbsp;
-    [About RTAI-Lab](https://github.com/mmorandi/RTAI/wiki/About-RTAI-Lab) &nbsp;
-    [Documentation](https://github.com/mmorandi/RTAI/wiki/Documentation) &nbsp;
-    [RTAI Team](https://github.com/mmorandi/RTAI/wiki/RTAI-Team) &nbsp;
-    [Archive announcements](https://github.com/mmorandi/RTAI/wiki/Archive-announcements)
+    [About RTAI](About-RTAI) &nbsp;
+    [About RTAI-Lab](About-RTAI-Lab) &nbsp;
+    [Documentation](Documentation) &nbsp;
+    [RTAI Team](RTAI-Team) &nbsp;
+    [Archive announcements](Archive-announcements)
 ***
 
 This is the homepage of **RTAI** - the **RealTime Application Interface** for **Linux** - which lets you write applications with strict timing constraints for your favorite operating system. Like Linux itself, this software is a community effort. If you are interested in what it does, just join our mailing list and help our team!
@@ -39,4 +39,4 @@ Two development branches are available:
 
 # RTAI Mailing Lists
 - [Search / View Archives](https://mail.rtai.org/pipermail/rtai/?&MMN_position=21:21)
-- [Subscribe / Unsubscribe instructions](https://github.com/mmorandi/RTAI/wiki/Mailing-List)
+- [Subscribe / Unsubscribe instructions](Mailing-List)
